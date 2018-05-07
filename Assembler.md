@@ -61,7 +61,7 @@ LSL can be replaced by LSR, ASR.
 | [LDR Rd, MEM](#ldr) | Word Load address MEM into Rd |
 | [LDRB Rd, MEM](#ldrb) | Byte Load address MEM into Rd |
 | [STR Rs, MEM](#str) | Word Store Rs into MEM |
-| [STRB Rs, MEM](#strb) Byte Store LS byte of Rs into MEM |
+| [STRB Rs, MEM](#strb) | Byte Store LS byte of Rs into MEM |
 
 ### Multiple Register Memory
 
