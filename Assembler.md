@@ -27,7 +27,41 @@
 
 ### Compare
 
+| OpCode | Operation |
+|:--------|:----------------|
+| [CMP Rn, op2](#cmp) | Set NZCV on Rn - op2 |
+| [CMN Rn, op2](#cmn) | Set NZCV on Rd + op2 |
+| [TST Rn, op2](#tst) | Set NZ on Rd AND op2 |
+| [TEQ Rn, op2](#teq) | Set NZ on Rd EOR op2 |
+
 ### Memory
+
+| MEM | Effective Address (EA) | indexing |
+|:-------|:-------------|:-----------|
+| [Rb] | Rb | None |
+| [Rb,#N] | Rb + N | None |
+| [Rb, Rx] | Rb + Rx | None |
+| [Rb, Rx, LSL #S] | Rb + Rx* 2^S | None |
+| [Rb,#N]! | Rb + N | Rb := EA |
+| [Rb, Rx]! | Rb + Rx | Rb := EA |
+| [Rb, Rx, LSL #S]! | Rb + Rx* 2^S | Rb := EA |
+| [Rb],#N | Rb | Rb + N |
+| [Rb], Rx | Rb  | Rb + Rx |
+| [Rb], Rx, LSL #S] | Rb | Rb + Rx* 2^S |
+| SYMBOL | SYMBOL | None |
+
+LSL can be replaced by LSR, ASR.
+
+
+
+
+
+| OpCode | Operation |
+|:--------|:----------------|
+| [LDR Rd, MEM] | Word Load address MEM into Rd |
+| [LDRB Rd, MEM] | Byte Load address MEM into Rd |
+| [STR Rs, MEM] | Word Store Rs into MEM |
+| [STRB Rs, MEM] Byte Store LS byte of Rs into MEM |
 
 ### Multiple Register Memory
 
