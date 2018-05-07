@@ -4,4 +4,4 @@ The Visual2 source code is currently closed, but anyone seriously interested can
 
 This site is for documentation used by Visual2.
 
-[Assembler Instruction Guide](#assembler)
+[Assembler Instruction Guide](assembler)
